@@ -214,7 +214,7 @@ Analyze geographic and time-based demand patterns.
 ## 🛠 Tools & Technologies Used
 
 - **Microsoft Power BI**
-- **Microsoft Fabric / Power BI Service**
+- **Power BI Service**
 - **DAX (Data Analysis Expressions)**
 - Data Modeling & Relationships
 - Time Intelligence
@@ -257,11 +257,10 @@ This dashboard enables Uber stakeholders to:
 
 ## 👤 Author
 
-**Pralhad Balaji Jadhav**  
-Aspiring Data Analyst | Power BI | Data Analytics  
+**Sanika Khandelwal**   
 
 📌 GitHub Repository:  
-https://github.com/parlhad/Uber_Power-BI_Project
+https://github.com/Sanikaaa27/Uber-Ride-Analytics-PowerBI
 
 ---
 
