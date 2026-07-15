@@ -398,9 +398,6 @@ This project is intended for **learning, portfolio, and demonstration purposes**
 
 The dashboard is based on and adapted from the **Uber Power BI Project by parlhad**. It was used as a foundation for hands-on learning and portfolio development involving Power BI, DAX, data modeling, business analytics, and dashboard design.
 
-**Original project repository:**  
-https://github.com/parlhad/Uber_Power-BI_Project
-
 ---
 
 ⭐ If you found this project useful, consider starring the repository.
