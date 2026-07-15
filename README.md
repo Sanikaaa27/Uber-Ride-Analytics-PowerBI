@@ -1,269 +1,406 @@
-# 🚖 Uber Power BI Dashboard – Business Analytics Project
+# 🚖 Uber Ride Analytics Dashboard | Power BI Business Analytics Project
 
-An end-to-end **Power BI analytics dashboard** designed to analyze Uber ride data and deliver actionable insights across **bookings, revenue, vehicles, customers, and locations**.  
-This project focuses on **business-driven analytics**, data modeling, DAX calculations, and professional dashboard design.
+An interactive **Power BI business analytics dashboard** designed to analyze ride-hailing data and generate actionable insights across **bookings, revenue, vehicle performance, customer behavior, cancellations, and locations**.
+
+This project focuses on transforming ride-level transactional data into meaningful business insights using **Power BI, DAX, data modeling, time intelligence, KPI design, and interactive dashboard development**.
 
 ---
 
 ## 📌 Project Overview
 
-Uber operates at a large scale with thousands of daily rides. Managing such operations requires transforming raw ride data into **meaningful insights** that support decision-making.  
-This project addresses key business questions related to **performance monitoring, revenue optimization, customer behavior, and operational efficiency** using Microsoft Power BI.
+Ride-hailing platforms generate large volumes of transactional data across bookings, customers, vehicles, payments, cancellations, ratings, and locations. Transforming this raw data into meaningful insights is essential for understanding operational performance and supporting data-driven decisions.
+
+This project presents an interactive **six-page Power BI dashboard**, consisting of one landing page and five analytical pages, to explore key business questions related to:
+
+- Booking and operational performance
+- Revenue trends and potential revenue loss
+- Vehicle-wise performance
+- Customer behavior and cancellations
+- Geographic and time-based demand patterns
 
 ---
 
 ## 🎯 Business Objectives
 
-- Monitor overall ride and revenue performance
-- Identify revenue drivers and loss areas
-- Analyze vehicle-wise contribution and efficiency
-- Understand customer behavior and cancellation impact
-- Identify peak demand locations and time slots
-- Enable data-driven operational and strategic decisions
+The dashboard is designed to:
+
+- Monitor overall ride-booking and revenue performance
+- Identify major revenue drivers and potential loss areas
+- Analyze vehicle-wise contribution and ride completion efficiency
+- Understand customer behavior and cancellation patterns
+- Measure the estimated revenue impact of cancelled rides
+- Identify high-demand pickup and drop-off locations
+- Analyze peak demand across different days and time slots
+- Support data-driven operational and strategic decision-making
 
 ---
 
 ## 📂 Dataset Overview
 
-The dataset represents **ride-level transactional data** and includes:
+The project uses a sample ride-hailing dataset containing approximately **150,000 ride records** and more than **10 features**.
 
-- Booking details (Booking ID, Status, Value)
-- Vehicle types (Auto, Bike, Sedan, XL, etc.)
-- Customer information
-- Pickup and drop locations
-- Distance traveled
-- Time and date attributes
-- Ratings and cancellation reasons
+The dataset includes information related to:
 
-Data is analyzed on **monthly and quarterly** levels to identify trends and patterns.
+- Booking ID and booking status
+- Booking value and revenue
+- Vehicle type
+- Customer ID
+- Pickup and drop-off locations
+- Ride distance
+- Booking date and time
+- Payment method
+- Customer ratings
+- Driver ratings
+- Cancellation reasons
+
+The data is analyzed across **monthly and quarterly periods**, vehicle categories, customer segments, locations, payment methods, weekdays, and time slots.
 
 ---
 
 ## 🧱 Dashboard Architecture
 
-The dashboard is structured into **five analytical pages**, each serving a specific business requirement:
+The dashboard consists of **six interactive pages**:
 
-1. Overview  
-2. Vehicle  
-3. Revenue  
-4. Customer  
-5. Location  
+1. **Home** — Landing and navigation page
+2. **Overview** — Executive-level business performance
+3. **Vehicle** — Vehicle-wise performance analysis
+4. **Revenue** — Revenue trends and financial risk analysis
+5. **Customer** — Customer behavior and cancellation analysis
+6. **Location** — Geographic and time-based demand analysis
 
-Interactive navigation buttons and filters allow seamless movement between pages.
-
----
-
-## 📊 Page-wise Business Explanation
+Interactive navigation buttons allow seamless movement between dashboard pages.
 
 ---
 
-### 1️⃣ Home / Landing Page
+## 📊 Dashboard Pages & Business Analysis
+
+### 1️⃣ Home | Landing Page
 
 **Purpose**
-- Introduces the Uber analytics dashboard
-- Provides context and navigation for users
+
+The Home page introduces the Uber Ride Analytics Dashboard and provides a clean navigation interface for accessing all analytical sections.
 
 **Key Features**
-- Uber branding and visual identity
-- Brief description of dashboard purpose
-- Navigation buttons to all analytical pages
+
+- Dashboard introduction and context
+- Clean visual design
+- Navigation buttons for all analytical pages
+- Consistent dashboard branding
 
 **Business Value**
-- Improves user experience
-- Makes the dashboard portfolio and stakeholder-ready
+
+- Improves report navigation and user experience
+- Provides clear context before users explore detailed analytics
+- Creates a professional entry point for the dashboard
+
+<p align="center">
+  <img src="Home.png" alt="Uber Ride Analytics Home Dashboard" width="1000"/>
+</p>
 
 ---
-<img src="Home.png" alt="Home" width="1000"/>
 
----
-
-### 2️⃣ Overview Page
+### 2️⃣ Overview | Executive Performance Analysis
 
 **Business Requirement**
-Provide a high-level snapshot of Uber’s operational and financial performance.
 
-**KPIs Displayed**
+Provide a high-level snapshot of overall ride-booking, revenue, distance, location, and service performance.
+
+**Key KPIs**
+
 - Total Bookings
 - Lost Bookings
 - Total Revenue
 - Total Distance
 - Average Distance per Ride
 
-**Insights Provided**
+**Analysis Provided**
+
 - Monthly and quarterly booking trends
-- Revenue trends over time
-- Revenue by vehicle type
-- Top pickup and drop locations
-- Average customer and driver ratings
+- Monthly and quarterly revenue trends
+- Revenue contribution by vehicle type
+- Top pickup location
+- Top drop-off location
+- Average customer rating
+- Average driver rating
 
 **Business Value**
-- Enables quick executive-level decision-making
-- Identifies overall growth, decline, or inefficiencies
+
+- Provides a consolidated executive view of business performance
+- Highlights important trends and operational patterns
+- Helps identify potential areas of growth or inefficiency
+
+<p align="center">
+  <img src="Overview.png" alt="Uber Ride Analytics Overview Dashboard" width="1000"/>
+</p>
 
 ---
-<img src="Overview.png" alt="Overview" width="1000"/>
 
----
-
-### 3️⃣ Vehicle Page
+### 3️⃣ Vehicle | Fleet Performance Analysis
 
 **Business Requirement**
-Analyze performance at the vehicle level to optimize fleet usage.
+
+Analyze performance across different vehicle categories to understand revenue contribution, booking volume, and ride completion efficiency.
 
 **Key Metrics**
-- Booking count by vehicle
+
+- Customer count by vehicle type
 - Revenue by vehicle type
+- Completed bookings
 - Revenue contribution percentage
 - Ride completion rate
 - Ride incomplete rate
 
-**Insights Provided**
-- Identification of top revenue-generating vehicles
-- Comparison of completion efficiency across vehicle types
-- Sparkline trends for completed bookings
+**Analysis Provided**
+
+- Identification of the highest revenue-generating vehicle categories
+- Comparison of booking performance across vehicle types
+- Ride completion and incomplete-rate analysis
+- Monthly booking trends using sparklines
 
 **Business Value**
-- Supports fleet optimization
-- Helps improve pricing and incentive strategies
+
+- Supports vehicle-category performance analysis
+- Helps identify high-performing and underperforming segments
+- Provides insights that could support fleet allocation and pricing decisions
+
+<p align="center">
+  <img src="Vehicle.png" alt="Uber Vehicle Performance Dashboard" width="1000"/>
+</p>
 
 ---
-<img src="Vehicle.png" alt="Vehicle" width="1000"/>
 
----
-### 4️⃣ Revenue Page
+### 4️⃣ Revenue | Financial Performance Analysis
 
 **Business Requirement**
-Provide detailed financial insights and identify revenue risks.
+
+Analyze revenue trends, payment behavior, customer contribution, and potential revenue loss.
 
 **Key Analysis**
+
 - Monthly and quarterly revenue trends
 - Revenue by vehicle type
-- Revenue by payment method (UPI, Cash, Wallet, Cards)
-- Revenue by top customers
+- Revenue by payment method
+- Revenue contribution by top customers
 
 **Efficiency & Risk Metrics**
+
 - Month-on-Month revenue change
 - Average revenue per booking
 - Revenue per kilometer
-- Lost revenue estimation
+- Estimated lost revenue
 
 **Business Value**
-- Identifies profitable segments
-- Detects revenue leakage
-- Supports financial planning and strategy
+
+- Identifies high-performing revenue segments
+- Highlights potential revenue leakage
+- Reveals customer and payment-method contribution patterns
+- Supports financial performance analysis and planning
+
+<p align="center">
+  <img src="Revenue.png" alt="Uber Revenue Analysis Dashboard" width="1000"/>
+</p>
 
 ---
-<img src="Revenue.png" alt="Revenue" width="1000"/>
 
----
-
-### 5️⃣ Customer Page
+### 5️⃣ Customer | Customer Behavior & Cancellation Analysis
 
 **Business Requirement**
-Understand customer behavior, loyalty, and cancellation impact.
+
+Understand customer behavior, repeat usage, cancellation patterns, and the potential financial impact of cancelled bookings.
 
 **Customer Segmentation**
+
 - First-time customers
 - Returning customers
 - Regular customers
 
 **Key Metrics**
+
 - Customer cancellation rate
 - Customer cancellation count
 - Customer revenue risk percentage
-- Estimated revenue impact due to customer cancellations
+- Estimated revenue impact of customer cancellations
 
-**Insights Provided**
-- Top customer cancellation reason (e.g., Wrong Address)
-- Customer trend over time
-- Payment method preference
-- Detailed customer-level table
+**Analysis Provided**
+
+- Customer trends over time
+- Payment-method preferences
+- Top customer cancellation reasons
+- Detailed customer-level booking analysis
+- Estimated revenue impact of cancelled rides
 
 **Business Value**
-- Improves customer retention strategies
-- Reduces revenue loss due to cancellations
-- Enhances customer experience
+
+- Supports customer retention analysis
+- Helps identify cancellation patterns
+- Highlights customers and behaviors associated with potential revenue risk
+- Provides insights for improving the overall customer experience
+
+<p align="center">
+  <img src="Customer.png" alt="Uber Customer Analysis Dashboard" width="1000"/>
+</p>
 
 ---
-<img src="Customer.png" alt="Customer" width="1000"/>
 
----
-
-### 6️⃣ Location Page
+### 6️⃣ Location | Geographic & Demand Analysis
 
 **Business Requirement**
-Analyze geographic and time-based demand patterns.
 
-**Key Insights**
+Analyze geographic activity, travel distance, and time-based demand patterns.
+
+**Key Analysis**
+
 - Total distance by vehicle type
-- Distance covered by location
-- Top active areas
+- Distance covered across locations
+- High-activity areas
 - Peak demand time slots
 - Day-wise and time-slot heatmap analysis
+- Monthly and quarterly distance trends
 
 **Business Value**
-- Optimizes driver allocation
-- Supports surge pricing decisions
-- Improves city-level operations
+
+- Helps identify areas with higher ride activity
+- Supports driver-allocation analysis
+- Reveals peak-demand periods
+- Provides insights that could support operational planning and dynamic pricing strategies
+
+<p align="center">
+  <img src="Location.png" alt="Uber Location and Demand Analysis Dashboard" width="1000"/>
+</p>
 
 ---
-<img src="Location.png" alt="Location" width="1000"/>
+
+## 📈 Key Dashboard KPIs
+
+| KPI | Value |
+|---|---:|
+| Total Bookings | 93K |
+| Lost Bookings | 57K |
+| Total Revenue | 52M |
+| Total Distance | 2.51M |
+| Average Distance per Ride | 24.64 |
+| Average Customer Rating | 4.40 |
+| Average Driver Rating | 4.23 |
+
+> KPI values shown above are based on the sample dataset and may change depending on dashboard filters and selected vehicle categories.
+
 ---
 
+## 💡 Key Business Insights
 
-## 🛠 Tools & Technologies Used
+Based on the dashboard analysis:
 
-- **Microsoft Power BI**
-- **Power BI Service**
-- **DAX (Data Analysis Expressions)**
-- Data Modeling & Relationships
-- Time Intelligence
-- KPI Design & Dashboard UX Principles
+- **Auto** generated the highest revenue contribution among the analyzed vehicle categories.
+- **UPI** was the leading payment method by total revenue.
+- Average customer and driver ratings remained above **4.0**, indicating positive overall service ratings within the sample dataset.
+- Different vehicle categories showed significant variation in booking volume, revenue contribution, and ride completion.
+- Certain weekdays and time slots experienced higher ride activity than others.
+- Cancellation analysis revealed measurable potential revenue loss.
+- Geographic analysis highlighted high-activity pickup and drop-off areas.
+- Customer-level analysis helped identify repeat usage, cancellation behavior, and potential revenue risk.
 
+---
 
+## 🛠️ Tools & Technologies
 
-## 📈 Business Impact
+- **Microsoft Power BI Desktop** — Dashboard development and interactive data visualization
+- **DAX (Data Analysis Expressions)** — KPI calculations and business measures
+- **Power Query** — Data preparation and transformation
+- **Data Modeling** — Table relationships and analytical model design
+- **Time Intelligence** — Monthly and quarterly trend analysis
+- **Data Visualization** — Interactive charts, KPI cards, heatmaps, tables, and sparklines
+- **Dashboard UX Design** — Navigation, layout, and visual consistency
 
-This dashboard enables Uber stakeholders to:
+---
 
-- Track business performance in real time
-- Identify revenue growth and loss areas
-- Improve fleet and driver utilization
-- Reduce ride cancellations
-- Enhance customer satisfaction
-- Make informed, data-driven decisions
+## 📂 Project Structure
+
+```text
+Uber-Ride-Analytics-PowerBI/
+│
+├── Uber.pbix
+├── Home.png
+├── Overview.png
+├── Vehicle.png
+├── Revenue.png
+├── Customer.png
+├── Location.png
+├── Uber Power BI Dashboard Insight Report.docx
+└── README.md
+```
+
+---
+
+## 📈 Potential Business Applications
+
+This dashboard demonstrates how ride-hailing data analytics could help stakeholders:
+
+- Monitor overall booking and revenue performance
+- Identify high-performing vehicle categories
+- Understand customer behavior and repeat usage
+- Analyze cancellation patterns and potential revenue loss
+- Identify high-demand locations and time slots
+- Support fleet allocation and operational planning
+- Make informed, data-driven business decisions
 
 ---
 
 ## 📚 Key Learnings
 
-- End-to-end Power BI dashboard development
-- Translating business requirements into analytics
-- Practical use of DAX for real-world problems
-- Data storytelling and professional dashboard design
-- UX considerations for enterprise dashboards
+Through this project, the following Power BI and business analytics concepts were explored:
+
+- Multi-page Power BI dashboard development
+- Translating business requirements into analytical views
+- KPI development using DAX
+- Data modeling and table relationships
+- Time-intelligence analysis
+- Customer segmentation
+- Cancellation and revenue-risk analysis
+- Geographic and time-based demand analysis
+- Data storytelling through interactive dashboards
+- Dashboard navigation and UX design
 
 ---
 
 ## 🚀 Future Enhancements
 
-- Real-time data integration
+Potential improvements include:
+
+- Real-time or near-real-time data integration
 - Predictive demand forecasting
 - Customer churn prediction
+- Cancellation-risk prediction
 - Driver performance analytics
-- Advanced AI-based insights
+- Dynamic pricing analysis
+- Advanced geographic mapping
+- AI-assisted business insights
 
 ---
 
 ## 👤 Author
 
-**Sanika Khandelwal**   
+**Sanika Khandelwal**
 
-📌 GitHub Repository:  
+B.Tech — Artificial Intelligence & Data Science  
+Focused on **Data Analytics, Machine Learning, Python, SQL, and Power BI**
+
+📌 GitHub:  
+https://github.com/Sanikaaa27
+
+📌 Project Repository:  
 https://github.com/Sanikaaa27/Uber-Ride-Analytics-PowerBI
 
 ---
 
-## 📎 Note
+## 📎 Note & Attribution
 
-This project is created for **learning, portfolio, and demonstration purposes** using a sample dataset OF 1,50,000 rows and more than 10 Features
+This project is intended for **learning, portfolio, and demonstration purposes** and uses a sample dataset containing approximately **150,000 ride records** and more than **10 features**.
+
+The dashboard is based on and adapted from the **Uber Power BI Project by parlhad**. It was used as a foundation for hands-on learning and portfolio development involving Power BI, DAX, data modeling, business analytics, and dashboard design.
+
+**Original project repository:**  
+https://github.com/parlhad/Uber_Power-BI_Project
+
+---
+
+⭐ If you found this project useful, consider starring the repository.
